@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  margin: 0;
+}
+.container {
+  background: rgb(137, 130, 130);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 300px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.input-group {
+  display: flex;
+}
+#task-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+button {
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+li {
+  padding: 10px;
+  border-bottom: 1px solid #ee2828;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+li.completed span {
+  text-decoration: line-through;
+  color: #14e64f;
+}
+.actions button {
+  margin-left: 5px;
+  cursor: pointer;
+}
